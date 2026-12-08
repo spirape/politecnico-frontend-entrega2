@@ -2,3 +2,8 @@ node_modules/
 .next/
 next-env.d.ts
 *.tsbuildinfo
+# Entrega 3
+entrega3/**/node_modules/
+entrega3/**/dist/
+entrega3/pages-dist/
+entrega3/**/.__mf__temp/

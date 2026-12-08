@@ -1,0 +1,25 @@
+{
+  "name": "shell",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Shell (host) del portal: navegación global, layout, sesión, carga de microfrontends y respaldo ante fallos. Sin lógica de negocio. Equipo hipotético: Plataforma.",
+  "scripts": {
+    "dev": "vite --port 5170 --strictPort",
+    "build": "tsc --noEmit -p . && vite build",
+    "preview": "vite preview --port 5170 --strictPort",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit -p ."
+  },
+  "dependencies": {
+    "@portal/bff-simulado": "1.0.0",
+    "@portal/contratos": "1.0.0",
+    "@portal/ui": "1.0.0",
+    "@tanstack/react-query": "^5.108.6",
+    "msw": "^2.15.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-router": "^7.18.7",
+    "zod": "^4.6.7"
+  }
+}

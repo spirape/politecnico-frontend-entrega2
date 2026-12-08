@@ -1,0 +1,25 @@
+/* Tokens de diseño (fuente única de verdad, igual que en la Entrega 1).
+   Primitivos = valores; semánticos = intención. Los componentes solo usan semánticos. */
+:root {
+  /* primitivos */
+  --azul-700: #005b96; --azul-800: #00436e; --azul-foco: #0077b6;
+  --gris-900: #14212b; --gris-600: #4a5a68; --gris-500: #73838f; --gris-050: #f3f8fb;
+  --rojo-700: #b42318; --verde-700: #1c6e3d;
+
+  /* semánticos */
+  --color-accion: var(--azul-700);
+  --color-accion-hover: var(--azul-800);
+  --color-texto: var(--gris-900);
+  --color-texto-sec: var(--gris-600);
+  --color-borde-control: var(--gris-500);
+  --color-superficie: var(--gris-050);
+  --color-error: var(--rojo-700);
+  --color-exito: var(--verde-700);
+  --color-foco: var(--azul-foco);
+
+  --font-familia: Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-14: 0.875rem; --font-16: 1rem; --font-20: 1.25rem; --font-24: 1.5rem; --font-32: 2rem;
+  --espacio-1: 4px; --espacio-2: 8px; --espacio-3: 16px; --espacio-4: 24px; --espacio-5: 32px;
+  --tactil-min: 48px; /* ley de Fitts: área táctil mínima */
+  --radio: 8px;
+}

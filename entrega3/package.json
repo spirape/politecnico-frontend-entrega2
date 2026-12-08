@@ -1,0 +1,33 @@
+{
+  "name": "portal-polinatacion-microfrontends",
+  "version": "0.3.0",
+  "private": true,
+  "description": "Prototipo Entrega 3 - Arquitectura Front-End: evolución a microfrontends (shell + 3 remotes con Module Federation). Caso ficticio: escuela de natación polinatación.",
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "dev": "concurrently -k -n shell,activ,autog,inscr -c blue,green,magenta,yellow \"npm:dev -w apps/shell\" \"npm:dev -w apps/mfe-activacion\" \"npm:dev -w apps/mfe-autogestion\" \"npm:dev -w apps/mfe-inscripciones\"",
+    "build": "npm run build -w apps/mfe-activacion -w apps/mfe-autogestion -w apps/mfe-inscripciones -w apps/shell",
+    "preview": "concurrently -k -n shell,activ,autog,inscr \"npm:preview -w apps/shell\" \"npm:preview -w apps/mfe-activacion\" \"npm:preview -w apps/mfe-autogestion\" \"npm:preview -w apps/mfe-inscripciones\"",
+    "build:pages": "node scripts/build-pages.mjs",
+    "test": "npm test --workspaces --if-present",
+    "typecheck": "npm run typecheck --workspaces --if-present"
+  },
+  "devDependencies": {
+    "@module-federation/vite": "^1.25.4",
+    "@testing-library/dom": "^10.4.2",
+    "@testing-library/jest-dom": "^6.9.1",
+    "@testing-library/react": "^16.3.3",
+    "@types/node": "^22.20.7",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^5.2.0",
+    "concurrently": "^9.2.5",
+    "jsdom": "^26.1.0",
+    "typescript": "~5.9",
+    "vite": "^7.3.8",
+    "vitest": "^3.2.7"
+  }
+}

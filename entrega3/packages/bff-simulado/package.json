@@ -1,0 +1,11 @@
+{
+  "name": "@portal/bff-simulado",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "BFF simulado en el navegador con MSW (Mock Service Worker). Reemplaza los route handlers de Next.js de la Entrega 2 para que el prototipo se publique como sitio estático.",
+  "main": "src/index.ts",
+  "types": "src/index.ts",
+  "exports": { ".": "./src/index.ts", "./handlers": "./src/handlers.ts" },
+  "peerDependencies": { "msw": "^2.0.0", "zod": "^4.0.0" }
+}
